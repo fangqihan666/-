@@ -1,0 +1,57 @@
+h1{
+    font-size: 90px;
+    
+}
+.contain{
+    display: flex;
+    flex-wrap: wrap;
+    width: 620px;
+    background-color: black;
+    margin: auto;
+    gap:10px;
+}
+.cell{
+    width:200px;
+    height: 200px;
+    background-color:white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.button1 {
+    position: absolute;        
+    top: 50%;                   
+    width: 100%;                          
+    text-align: center;
+    pointer-events: none;   
+    display: none;           
+}
+
+.button1 button {
+    pointer-events: auto;    
+    padding: 12px 40px;    
+    font-size: 50px;      
+    border: none;         
+    border-radius: 6px;    
+    background-color: rgb(151, 199, 178); 
+    cursor: pointer;       
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1); 
+    transition: 0.2s;      
+}
+
+.button1 button:hover {
+    background-color: #14b842; 
+    transform: scale(1.02);   
+}
+
+body{
+    background-color: bisque;
+    background-size: 1500px;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.cell.hover-x{color:#999;font-size: 120px; }
+.cell.hover-o{color:#999;font-size: 120px;}
+.cell.filled-x{color:#db0606;font-size: 120px;}
+.cell.filled-o{color:#340bc7;font-size: 120px;}
